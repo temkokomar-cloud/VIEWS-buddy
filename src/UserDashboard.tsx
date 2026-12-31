@@ -212,7 +212,7 @@ export function UserDashboard({
     if (!thumbTopic.trim()) return;
     setThumbLoading(true);
     try {
-      const res = await fetch('http://localhost:8000/api/v1/thumbnail/generate', {
+      const res = await fetch('https://views-buddy-gold.vercel.app/', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ topic: thumbTopic, format: 'shorts_9_16' }),

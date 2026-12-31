@@ -24,7 +24,7 @@ interface SlidingAuthCardProps {
   initialView?: 'login' | 'register';
 }
 
-const API_BASE_URL = 'http://localhost:8000';
+const API_BASE_URL = 'https://views-buddy-gold.vercel.app/';
 
 export function SlidingAuthCard({
   onLoginSuccess,
